@@ -1,1 +1,1 @@
-You can Intall the  my library using `npm i tss-grid`
+You can Install the  my library using `npm i tss-grid`
