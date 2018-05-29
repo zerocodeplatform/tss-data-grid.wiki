@@ -9,7 +9,7 @@ as
 
 * `<lib-data-view *ngIf='styling && styling=="data-view"' [options]="options"></lib-data-view>`
 
-import the Interface from tss-grid library in whichever component you have to use
+* import the Interface from tss-grid library in whichever component you have to use
 
 `Import {DataGridoptions} from 'tss-grid'`
 
@@ -24,4 +24,4 @@ import the Interface from tss-grid library in whichever component you have to us
       paginator:false
    }`
 
-ForDemo Visit:
+**ForDemo Visit**: [TssGrid](https://stackblitz.com/edit/angular-gzphe5?file=angular.json)
