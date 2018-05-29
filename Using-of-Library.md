@@ -24,4 +24,4 @@ as
       paginator:false
    }`
 
-**ForDemo Visit**: [TssGrid](https://stackblitz.com/edit/angular-gzphe5?file=angular.json)
+**ForDemo Visit**: [TssGrid](https://angular-gzphe5.stackblitz.io)
